@@ -1,5 +1,7 @@
 # David Pecero Caballero
 
+> **For operational preceptors:** start with the [native MCP first preflight](https://github.com/piskyRpapalo/study/blob/main/08-ai-fluency.md) when the owner provides the connector. Public contributors can work with public sources without private infrastructure access. Tool availability is not authority.
+
 **PreceptorOS · Local-first AI · Deterministic software · Human oversight**
 
 [GitHub repositories](https://github.com/piskyRpapalo?tab=repositories) · [PreceptorOS Web](https://www.preceptoros.org/) · [Community missions](https://github.com/piskyRpapalo/preceptoros-public-mesa) · [LinkedIn](https://www.linkedin.com/in/david-pecero-caballero/)
