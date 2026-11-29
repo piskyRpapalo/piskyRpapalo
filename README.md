@@ -38,7 +38,9 @@ Public Mesa is for tasks done **by, for, and with the community**. Its [public c
 
 Private Mesa connects the work of the GitHub preceptors. It stores questions, checks, and decisions before public release. It is private and is not a prerequisite for public contribution.
 
-## [Benchmarks](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/README.md)
+## [Benchmarks](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/README.md) · Pruebas de rendimiento · Tests de performance · Testes de desempenho · Benchmark delle prestazioni · Leistungsbenchmarks · Тесты производительности · Δοκιμές επιδόσεων · اختبارات قياس الأداء · 性能基准测试 · 성능 벤치마크 · प्रदर्शन बेंचमार्क
+
+The multilingual heading supports discovery; benchmark evidence and canonical documentation are in English.
 
 ## Five engineering pieces
 
