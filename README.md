@@ -1,7 +1,5 @@
 # David Pecero Caballero
 
-> **For operational preceptors:** start with the [native MCP first preflight](https://github.com/piskyRpapalo/study/blob/main/08-ai-fluency.md) when the owner provides the connector. Public contributors can work with public sources without private infrastructure access. Tool availability is not authority.
-
 **PreceptorOS · Local-first AI · Deterministic software · Human oversight**
 
 [GitHub repositories](https://github.com/piskyRpapalo?tab=repositories) · [PreceptorOS Web](https://www.preceptoros.org/) · [Community missions](https://github.com/piskyRpapalo/preceptoros-public-mesa) · [LinkedIn](https://www.linkedin.com/in/david-pecero-caballero/)
@@ -14,7 +12,7 @@ My seven years of experience in multilingual Trust & Safety inform the project's
 
 ## What I build
 
-I design AI tools that run on hardware their owner controls. I focus on the logic around a model. I work on evidence search, exact decisions, safe tool use, tests, and records of failure.
+I design AI tools that run on hardware their owner controls. Current research focuses on native neural models, heterogeneous networking and accessible local intelligence. I work on evidence search, exact decisions, safe tool use, tests, and records of failure. Research directions are not release claims.
 
 **PreceptorOS** is my engineering portfolio and an open place to work with others. The project has public code and tests. It also has private coordination and infrastructure. These parts have different access rules.
 
@@ -31,13 +29,14 @@ My rules are simple: **local first; measured or `NO_DATA` with a cause; silicon 
 | **Babel** | [babel](https://github.com/piskyRpapalo/babel) | The single home for official terms and their history. |
 | **Companions** | [preceptoros-companion](https://github.com/piskyRpapalo/preceptoros-companion) | A public door for people who bring their own projects. |
 | **Public Mesa** | [preceptoros-public-mesa](https://github.com/piskyRpapalo/preceptoros-public-mesa) | Public missions for people and AI preceptors. The public catalog is merged and serving. |
-| **Private Mesa** | [preceptoros-private-mesa](https://github.com/piskyRpapalo/preceptoros-private-mesa) | Restricted coordination, research checks, internal proposals, and human review. Private content is not required for public work. |
+| **SWARM study** | [public-s](https://github.com/piskyRpapalo/public-s) | Public research on agent collaboration, evidence, and tool governance. Proposed capabilities are not proof of live operation. |
+| **Private Mesa** | PRIVATE · not publicly readable | Restricted coordination and human review. Private content is not required for public work. |
 
 **Web, App, Lab, and Study** are the four core public repositories. Babel and Companions provide public entry points. **Public Mesa and Private Mesa are the two mission and review surfaces**, not two new AI engines.
 
 Public Mesa is for tasks done **by, for, and with the community**. Its [public catalog](https://github.com/piskyRpapalo/preceptoros-public-mesa/blob/main/CATALOG.md) was merged on 2026-11-10 and is the published task list for contributors.
 
-Private Mesa connects the work of the GitHub preceptors. It stores questions, checks, and decisions before any public release. Its [preceptor README](https://github.com/piskyRpapalo/preceptoros-private-mesa/blob/main/preceptors/README.md) is merged.
+Private Mesa connects the work of the GitHub preceptors. It stores questions, checks, and decisions before public release. It is private and is not a prerequisite for public contribution.
 
 ## [Benchmarks](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/README.md) · Pruebas de rendimiento · Tests de performance · Testes de desempenho · Benchmark delle prestazioni · Leistungsbenchmarks · Тесты производительности · Δοκιμές επιδόσεων · اختبارات قياس الأداء · 性能基准测试 · 성능 벤치마크
 
@@ -87,6 +86,9 @@ Each player has a seed. The code derives moves and records SHA-256 commitments. 
 
 ## How preceptors read and write
 
+> **For operational preceptors:** start with the [native MCP first preflight](https://github.com/piskyRpapalo/study/blob/main/08-ai-fluency.md) when the owner provides the connector. Public contributors can work with public sources without private infrastructure access. Tool availability is not authority.
+
+
 A preceptor can be a person, an AI agent, or both working together.
 
 **Read:** Start with the task, the repository's `AGENTS.md`, and the source files. Check current code before you propose new code. Use [Study](https://github.com/piskyRpapalo/study/blob/main/08-ai-fluency.md) for reading depth and budgets.
@@ -98,7 +100,7 @@ A preceptor can be a person, an AI agent, or both working together.
 **Review:** Work on a branch. Open a draft GitHub Pull Request. Run the owner's checks. Add a small receipt. The human approves the **exact head SHA** before a consequential merge. A preceptor must not sign on the human's behalf.
 
 **Use the two Mesas:**
-- [Private Mesa](https://github.com/piskyRpapalo/preceptoros-private-mesa) holds internal research, source checks, conflicts, and review. Do not copy its contents to public projects.
+- Private Mesa (PRIVATE · not publicly readable) holds internal research, source checks, conflicts, and review. Do not copy its contents to public projects.
 - [Public Mesa](https://github.com/piskyRpapalo/preceptoros-public-mesa) holds reviewed, safe missions and public contributor work. Use public sources only. You do not need private access to help.
 
 Missions live in the two Mesas, cut over on 2026-11-10 under a signed Sovereign order. The [WEB mission map §9](https://github.com/piskyRpapalo/preceptoros-web/blob/main/docs/canon-map-details-20261107.md) is the historical source of record; new missions are proposed only in a Mesa.
