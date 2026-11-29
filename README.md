@@ -28,7 +28,7 @@ My rules are simple: **local first; measured or `NO_DATA` with a cause; silicon 
 | **Study** | [study](https://github.com/piskyRpapalo/study) | Public methods, contracts, laws, and research. |
 | **Babel** | [babel](https://github.com/piskyRpapalo/babel) | The single home for official terms and their history. |
 | **Companions** | [preceptoros-companion](https://github.com/piskyRpapalo/preceptoros-companion) | A public door for people who bring their own projects. |
-| **Public Mesa** | [preceptoros-public-mesa](https://github.com/piskyRpapalo/preceptoros-public-mesa) | Public missions for people and AI preceptors. The public catalog is merged and serving. |
+| **Public Mesa** | [preceptoros-public-mesa](https://github.com/piskyRpapalo/preceptoros-public-mesa) | Public missions for people and AI preceptors. The public catalog is published on GitHub; this does not establish a running mission service. |
 | **SWARM study** | [public-s](https://github.com/piskyRpapalo/public-s) | Public research on agent collaboration, evidence, and tool governance. Proposed capabilities are not proof of live operation. |
 | **Private Mesa** | PRIVATE · not publicly readable | Restricted coordination and human review. Private content is not required for public work. |
 
@@ -64,7 +64,7 @@ A local model cannot read every file at once. This selector gives each text chun
 
 ### 3. Answers tied to checked source text
 
-[App · `hexelion_book.py`](https://github.com/piskyRpapalo/preceptoros-app/blob/main/hexelion_book.py) · [Local proxy](https://github.com/piskyRpapalo/preceptoros-app/blob/main/hexelion_proxy.py)
+[APP source snapshot (29 November 2026)](https://github.com/piskyRpapalo/preceptoros-app/tree/06d5ec58dff60498183e37c9429ca735abd5cf8a). This example describes source-level checks, not a deployed service.
 
 A fluent model answer is not a valid source citation. This code checks the SHA-256 value of each source. It limits prompt and quote sizes. It checks exact extracts before the answer can be accepted. The local proxy restricts network targets and returns a cause when a model is not available.
 
