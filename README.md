@@ -18,6 +18,12 @@ I design AI tools that run on hardware their owner controls. Current research fo
 
 My rules are simple: **local first; measured or `NO_DATA` with a cause; silicon proposes, the human signs.** A test result does not prove that a live service works. A source file does not prove an end-to-end feature.
 
+## Native neural intelligence
+
+I develop and train compact neural models from scratch for local-first AI. My experimental work includes models with fewer than ten million parameters, with a focus on accessible device interaction and controlled tool use on local hardware.
+
+This is an independent research line within PreceptorOS, not a product release. Model weights, training data, internal architecture and unpublished experimental results are not disclosed here.
+
 ## The ecosystem
 
 | Part | GitHub | What is built or in review |
