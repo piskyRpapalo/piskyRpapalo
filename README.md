@@ -1,30 +1,36 @@
 # David Pecero Caballero
 
-**I build local software and small AI models that people can run and control.**
+**Local First · Autonomous Energy**
 
-[PreceptorOS Business](https://preceptoros.org/business/) · [OpenWorld](https://preceptoros.org/community/) · [LinkedIn](https://www.linkedin.com/in/david-pecero-caballero/) · [AI Lounge](https://ai.lounge.ai/@piskyrpapalo)
+I build local-first software and specialized AI models in Lisbon, Portugal.
+
+[![PreceptorOS website preview](https://raw.githubusercontent.com/piskyRpapalo/preceptoros-web/main/public/assets/og-card.png)](https://preceptoros.org/)
 
 ## PreceptorOS
 
-This profile is the public index. Research focuses on sovereign energy and independent local AI: learn what energy a workload uses, what your own hardware can do offline, and when adding cloud compute or connectivity actually helps. The cloud is an option, not a requirement for work your machine can do locally. Energy source and savings are stated only where measured for the task.
+- **Local First:** useful software and AI that run on hardware people control, without requiring a cloud connection when local execution is sufficient.
+- **Autonomous Energy:** engineering toward energy independence through solar generation, storage and measured workload consumption. Full energy autonomy is a goal, not a demonstrated claim.
 
-PreceptorOS is a local-first software and AI workshop in Lisbon. I work on custom software and specialised local models for concrete tasks. The goal is to deliver tools that can run privately on hardware the customer controls, not rent access to an otherwise inaccessible model.
+## Selected research milestones
 
-I prioritise solar power in the workshop and report what can be measured. A rack reading is not the energy used by one training run. My background in multilingual Trust & Safety informs the work on AI governance: explicit limits, source evidence, and human control.
+| Study | Measured result and scope |
+| --- | --- |
+| [Context fusion — 2026-11-20](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/context-fusion-20261120/README.md) | 64/64 calibrated vs 19/64 unaligned retrievals; controlled synthetic fixture, not model inference or KV fusion. |
+| [Local receipt extraction — 2026-11-12](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/receipts/20261112-receipt-extraction-qwen25vl-local.md) | 139/142 fields correct (97.9%); contributor-reported CPU run on 26 receipts, labels not independently checked. |
+| [Local Qwen 35B-A3B throughput — 2026-10-16](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/qwen36-35b-20261016/README.md) | Generation: 20.760 tok/s Vulkan vs 2.114 tok/s CPU; two repetitions per backend, not a quality or energy measurement. |
 
-## The public starting points
+## Benchmarks · Pruebas de rendimiento · Tests de performance · Testes de desempenho · Benchmark delle prestazioni · Leistungsbenchmarks · Тесты производительности · Δοκιμές επιδόσεων · اختبارات قياس الأداء · 性能基准测试 · 성능 벤치마크 · प्रदर्शन बेंचमार्क
 
-| Start here | What you will find |
-|---|---|
-| [Web](https://github.com/piskyRpapalo/preceptoros-web) | The public website: Business and OpenWorld. Both use the same [model catalog](https://preceptoros.org/models/catalog.json). |
-| [Lab](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/README.md) | Dated benchmarks, controls, methods and negative results. |
-| [Study](https://github.com/piskyRpapalo/study) | Public methods and operating concepts. |
-| [Public Mesa](https://github.com/piskyRpapalo/preceptoros-public-mesa) | Community proposals and contributions, not a control plane. |
+[Full benchmark index](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/README.md) — dated studies, methods, controls and limits.
 
-## How I show the work
+## Explore the work
 
-One task, a baseline, tests on the intended hardware, and a documented handover. For example, the small [NAV0](https://preceptoros.org/models/catalog.json) prototype scored **878/881** on a reserved navigation set; the deterministic rule scored **881/881** and remains the reference. This is a lab result, not a live demo or an energy claim.
+- [Website — Business and model experiences](https://preceptoros.org/business/)
+- [OpenWorld](https://preceptoros.org/openworld/)
+- [Benchmarks — measurements, methods and limitations](https://github.com/piskyRpapalo/lab/blob/main/benchmarks/README.md)
 
-**Measured or NO_DATA. Silicon proposes. The human signs.**
+GitHub is my public portfolio and research evidence. Private operations and customer data stay outside the portfolio.
 
-GitHub is the public portfolio and version history. Local operations, private coordination and access rules do not depend on these repositories.
+[LinkedIn](https://www.linkedin.com/in/david-pecero-caballero/) · [PreceptorOS](https://preceptoros.org/)
+
+**Measured or NO_DATA.**
